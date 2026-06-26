@@ -1,0 +1,110 @@
+.stApp {
+    background: #f8fafc;
+    color: #0f172a !important;
+}
+
+section[data-testid="stSidebar"] {
+    background: linear-gradient(180deg, #052e16, #0f172a);
+}
+
+section[data-testid="stSidebar"] * {
+    color: white !important;
+}
+
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 2rem;
+}
+
+h1, h2, h3, h4 {
+    color: #0f172a !important;
+}
+
+.hero-card {
+    background: linear-gradient(135deg, #14532d, #16a34a);
+    padding: 42px;
+    border-radius: 28px;
+    color: white !important;
+    box-shadow: 0 18px 45px rgba(22, 163, 74, 0.25);
+    margin-bottom: 28px;
+}
+
+.hero-card h1,
+.hero-card h2,
+.hero-card p {
+    color: white !important;
+}
+
+.card {
+    background: white;
+    padding: 24px;
+    border-radius: 22px;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+    border: 1px solid #e5e7eb;
+    margin-bottom: 20px;
+}
+
+.feature-card {
+    background: white;
+    padding: 24px;
+    border-radius: 22px;
+    box-shadow: 0 10px 30px rgba(15, 23, 42, 0.08);
+    border-top: 5px solid #16a34a;
+    min-height: 170px;
+    margin-bottom: 22px;
+}
+
+[data-testid="metric-container"] {
+    background: white;
+    border-radius: 20px;
+    padding: 20px;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+    border-left: 5px solid #16a34a;
+}
+
+div[data-testid="stMetricValue"] {
+    color: #0f172a !important;
+}
+
+div[data-testid="stMetricLabel"] {
+    color: #475569 !important;
+}
+
+.stButton button,
+.stDownloadButton button {
+    width: 100%;
+    border-radius: 14px;
+    height: 48px;
+    font-weight: 700;
+}
+
+.footer {
+    text-align: center;
+    color: #64748b;
+    margin-top: 30px;
+}
+[data-testid="metric-container"] {
+    background: white;
+    padding: 18px;
+    border-radius: 18px;
+    box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+    border-top: 4px solid #16a34a;
+}
+
+.feature-card {
+    transition: all 0.3s ease;
+}
+
+.feature-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.12);
+}
+
+.about-card {
+    background: white;
+    padding: 24px;
+    border-radius: 22px;
+    box-shadow: 0 10px 30px rgba(15,23,42,0.08);
+    margin-bottom: 22px;
+    border-left: 5px solid #16a34a;
+}
